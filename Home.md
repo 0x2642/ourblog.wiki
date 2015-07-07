@@ -1,7 +1,7 @@
 Welcome to the ourblog wiki!
 
 # 数据结构
-* user
+* [user](/0x2642/ourblog/wiki/user)
 * post
  * postLog
 * tags
